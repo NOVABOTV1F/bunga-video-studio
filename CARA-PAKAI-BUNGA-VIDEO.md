@@ -8,7 +8,7 @@
 
 ## Membuat video
 
-1. Ketuk salah satu kartu contoh. Ada 10 video: video referensi utama dan 9 contoh animasi dari video yang kamu kirim. Pratinjau menampilkan klip aslinya, bukan bunga ilustrasi buatan baru. Klip contoh akan diulang jika lagu lebih panjang daripada klip.
+1. Ketuk salah satu kartu contoh. Ada 10 video: referensi utama dan 9 contoh animasi dari video yang kamu kirim. Kartu pilihan menampilkan cuplikan bergerak dari klip asli dan pratinjau besar memutar pilihanmu, bukan animasi bunga buatan baru. Klip contoh akan diulang jika lagu lebih panjang daripada klip.
 2. Pilih warna asli atau salah satu filter rona. Selain warna asli, filter bekerja pada seluruh frame sehingga warna latar juga bisa berubah.
 3. Pilih MP3 dari perangkatmu. Audio diproses lokal di browser dan tidak dikirim ke server.
 4. Lirik bersifat opsional. Aplikasi mencoba membaca lirik yang sudah tertanam di metadata/tag MP3 (jika ada). Jika tidak ada metadata lirik dan kolom dibiarkan kosong, video tidak menampilkan teks apa pun. Lirik yang ditempel dibagi rata sepanjang lagu. Ini bukan transkrip suara dan bukan pencocokan waktu nyanyian.
