@@ -28,11 +28,12 @@ Label menu bisa berbeda menurut versi Chrome. Untuk sekadar melihat web, buka `b
    ```
 
 5. Pilih rasio (16:9, vertikal 9:16, atau kotak 1:1), resolusi, fps, dan durasi. Tekan **Buat & unduh video**. Biarkan tab terbuka dan layar tidak terkunci sampai selesai; hasil masuk folder Unduhan.
-6. Setiap hasil video diberi watermark kecil **“by Aria”** di pojok kanan bawah.
+6. Saat render, ikon loading berputar dan progress bar bergerak sampai 100% setelah berkas selesai disiapkan. Perkiraan sisa waktu/sekitar jam selesai baru ditampilkan setelah laju awal terukur; angka ini indikatif dan berubah mengikuti kecepatan perangkat. Kalau render dihentikan, file dinamai `-parsial` dan progress tidak ditandai selesai.
+7. Video hasil hanya menambahkan watermark kecil **“by Aria”** di pojok kanan bawah. Nama aplikasi/pemilih warna tidak ditempel sebagai logo ke gambar video.
 
 ## Pilihan animasi
 
-Katalog awal mencakup 25 gaya dalam kelompok Mekar, Angin & kelopak, Cahaya, dan Fantasi, termasuk mekar bergantian, tarian angin, pusaran/salju kelopak, kunang-kunang, aurora, konfeti, gelembung, hujan bintang, dan kabut berkilau. Pilihan warna serta animasi dibuat agar katalog mudah diperluas.
+Katalog berisi 45 gaya dalam kelompok Mekar, Angin & kelopak, Cahaya, Fantasi, serta Bentuk bunga & taman. Selain efek sebelumnya, ada siluet sakura, teratai, mawar, tulip, dan kosmos dengan variasi latar dan efek seperti orbit, lentera, embun, pita cahaya, pelangi, dan kembang cahaya. Animasi/warna tambahan ini dibuat sebagai versi awal dan tetap perlu dicoba di HP untuk menilai kelancaran pada perangkatmu.
 
 Untuk menambah gaya, edit `ANIMATION_CATALOG` di `index.html`: variasi yang memakai efek partikel lama cukup ditambahkan sebagai konfigurasi (nama, grup, parameter mekar/goyang, dan tipe partikel). Untuk efek visual baru, tambahkan cabang renderer pada `drawParticles()`. Warna baru ditambahkan pada objek `palettes` dan tombol warna terkait.
 
