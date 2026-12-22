@@ -1,2 +1,20 @@
-# bunga-video-studio
-Aplikasi PWA mobile untuk membuat video bunga beranimasi dengan lirik, MP3, foto, dan ekspor di browser.
+# Bunga Video Studio
+
+PWA mobile-first berbahasa Indonesia untuk menyusun video bunga animasi di browser: pilih warna dan gaya, tempel lirik, masukkan audio lokal, opsional tambahkan gambar, pratinjau, lalu ekspor video.
+
+- **Privasi:** MP3 dan foto diproses lokal di browser, tidak diunggah oleh aplikasi.
+- **Animasi:** 25 gaya bunga/partikel, 11 palet warna, beberapa rasio video, gerakan kamera zoom/pan untuk gambar diam.
+- **Ekspor:** MP4 hanya bila browser mendukung rekaman MP4; selain itu WebM. Dukungan dan performa berbeda per perangkat.
+- **Lirik:** waktu otomatis dibagi merata atau masukkan timestamp manual. Bukan deteksi vokal.
+- **Batas gambar:** foto diam hanya diberi gerak kamera, tidak menghidupkan tubuh/wajah karakter. Tombol pencarian hanya membuka Google Images, tidak mengunduh gambar otomatis.
+- **Lisensi aset:** jangan tambahkan video referensi atau gambar yang hak pakainya belum jelas. Repo ini berisi aplikasi dan ikon buatan sederhana; referensi hanya inspirasi gaya.
+
+## Membuka dan memasang
+
+Untuk menguji, buka `index.html` di browser modern. Fitur instalasi PWA memerlukan hosting HTTPS. Untuk GitHub Pages, buka **Settings → Pages**, pilih `Deploy from a branch`, pilih `main` dan `/ (root)`, simpan, lalu tunggu URL Pages aktif. Di Android, buka URL itu melalui Chrome dan pilih **Install app / Tambahkan ke layar utama**.
+
+Panduan lengkap: [CARA-PAKAI-BUNGA-VIDEO.md](CARA-PAKAI-BUNGA-VIDEO.md).
+
+## Catatan perangkat
+
+Mulai dari 720p, 24 fps, dan audio sampai 3 menit di HP. Tetap buka tab selama ekspor. Jika browser hanya merekam WebM, gunakan aplikasi konverter tepercaya di perangkat bila perlu MP4. Tidak ada backend, API berbayar, atau konversi server.
