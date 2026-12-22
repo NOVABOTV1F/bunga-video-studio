@@ -1,11 +1,14 @@
-# Studio Video Bunga
+# Studio Bunga · Aria
 
-PWA/mobile web untuk membuat video bunga orisinal dari musik MP3 pribadi. Karya memakai lima ilustrasi bunga baru dan sepuluh preset gerak kamera/kelopak/cahaya, bukan footage TikTok; tidak ada logo TikTok yang ikut ke hasil.
+A mobile-first PWA and standalone HTML editor. Buat video bunga vertikal 9:16 dari MP3 lokal, opsional foto sendiri, dan lirik. Audio dan proses render tetap di browser.
 
-- Pilih satu dari 10 preset animasi, salah satu dari 8 palet, lalu tambahkan MP3. Gerak bunga dan cahaya bereaksi pada energi bass; aplikasi tidak mengukur BPM atau mengubah nada lagu.
-- Nama musik/artis dicoba dibaca dari tag MP3 dan bisa diedit. Artis opsional; judul ditampilkan di awal video bila kotaknya aktif.
-- Lirik bisa dibaca dari ID3 USLT/SYLT pada MP3, ditempel, atau diimpor dari sampai dua file `.lrc`, `.srt`, atau `.txt`. Timestamp LRC/SRT/SYLT digunakan; teks tanpa timestamp hanya dibagi rata. Tidak ada speech-to-text otomatis.
-- MP3 dan lirik diproses di browser, tidak diunggah. Gambar ilustrasi ikut disajikan sebagai aset statis.
-- Ekspor dibuat di sisi-klien dengan Canvas, Web Audio, dan MediaRecorder. MP4 dipakai hanya bila browser mendukung H.264 MP4; umumnya Chrome Android menghasilkan WebM. Format file mengikuti hasil rekaman nyata.
+## Fitur
+- 5 suasana bunga orisinal, 8 gerak animasi, dan 8 palet warna.
+- Foto sendiri dapat dipakai sebagai latar, diproses di perangkat.
+- Judul/artis dibaca dari ID3 jika tersedia; keduanya bisa diedit, nama artis opsional.
+- Lirik tempel, hingga dua file LRC/SRT/TXT, atau tag MP3 ID3 USLT/SYLT. Timestamp bisa diedit; teks tanpa timestamp dibagi rata sebagai perkiraan. Tidak ada transkripsi otomatis.
+- Gerak bereaksi pada energi/bass audio via Canvas dan Web Audio. Ini bukan deteksi BPM atau sinkronisasi vokal presisi.
+- Ekspor video Canvas + MediaRecorder dengan pilihan format berdasarkan dukungan browser, resolusi dan fps.
+- Tidak memerlukan API key/backend; MP3 dan lirik tidak diunggah.
 
-Untuk instalasi PWA, host folder ini melalui HTTPS. Langkah lengkap ada di `CARA-PAKAI-BUNGA-VIDEO.md`.
+Host file PWA lewat HTTPS untuk memasang di Android. Lihat `CARA-PAKAI-BUNGA-VIDEO.md`.
