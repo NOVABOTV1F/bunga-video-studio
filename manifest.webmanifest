@@ -1,11 +1,14 @@
 {
-  "name":"Studio Bunga · Aria",
-  "short_name":"Studio Bunga",
-  "lang":"id-ID",
-  "start_url":"./index.html",
-  "scope":"./",
-  "display":"standalone",
-  "background_color":"#100e20",
-  "theme_color":"#100e20",
-  "icons":[{"src":"assets/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+  "name": "Studio Video Lirik · Aria",
+  "short_name": "Video Lirik",
+  "description": "Editor video lirik musik lokal: pakai klip sendiri, ganti lagu, background dan foto anime.",
+  "lang": "id-ID",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d18",
+  "theme_color": "#100d18",
+  "icons": [
+    {"src":"assets/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
 }

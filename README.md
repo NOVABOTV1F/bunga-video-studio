@@ -1,14 +1,18 @@
-# Studio Bunga · Aria
+# Studio Video Lirik · Aria
 
-A mobile-first PWA and standalone HTML editor. Buat video bunga vertikal 9:16 dari MP3 lokal, opsional foto sendiri, dan lirik. Audio dan proses render tetap di browser.
+Editor video lirik musik mobile-first, berjalan di browser tanpa backend. Unggah klip video dan MP3 milikmu, tempel lirik, atur background serta foto anime sebagai layer, lalu ekspor 9:16.
 
-## Fitur
-- 5 suasana bunga orisinal, 8 gerak animasi, dan 8 palet warna.
-- Foto sendiri dapat dipakai sebagai latar, diproses di perangkat.
-- Judul/artis dibaca dari ID3 jika tersedia; keduanya bisa diedit, nama artis opsional.
-- Lirik tempel, hingga dua file LRC/SRT/TXT, atau tag MP3 ID3 USLT/SYLT. Timestamp bisa diedit; teks tanpa timestamp dibagi rata sebagai perkiraan. Tidak ada transkripsi otomatis.
-- Gerak bereaksi pada energi/bass audio via Canvas dan Web Audio. Ini bukan deteksi BPM atau sinkronisasi vokal presisi.
-- Ekspor video Canvas + MediaRecorder dengan pilihan format berdasarkan dukungan browser, resolusi dan fps.
-- Tidak memerlukan API key/backend; MP3 dan lirik tidak diunggah.
+## Yang tersedia
+- Klip MP4/WebM lokal tetap menjadi footage utama, diputar utuh tanpa dipotong. Suara klip dimute saat ekspor, diganti oleh audio pilihanmu.
+- Background berupa gradien warna atau gambar lokal. Slider ukuran klip memperlihatkan background di sekeliling klip.
+- Foto anime/gambar tambahan dapat diletakkan sebagai layer yang bisa digeser dan diubah ukurannya.
+- Judul musik, artis opsional, dan lirik tampil sebagai teks overlay. Lirik `[mm:ss.xx]` mengikuti timestamp; teks biasa dibagi rata sepanjang lagu sebagai perkiraan.
+- Pratinjau, 480/540/720p, 24/30 fps, dan ekspor melalui Canvas, Web Audio, serta MediaRecorder.
+- MP3, klip, dan gambar diproses lokal. Tidak ada akun, API key, upload file, atau backend.
 
-Host file PWA lewat HTTPS untuk memasang di Android. Lihat `CARA-PAKAI-BUNGA-VIDEO.md`.
+## Batasan penting
+- Watermark/logo yang sudah tertanam di video tetap terlihat. Aplikasi ini tidak menghapus watermark.
+- Background baru berada di belakang klip; bila latar lama sudah menyatu ke video opaque, aplikasi tidak memisahkannya otomatis. Kecilkan klip untuk menampilkan background di pinggir, atau gunakan footage yang punya alpha/transparansi bila tersedia.
+- Kualitas dan container ekspor bergantung pada browser/perangkat. MP4 hanya diunduh bila MediaRecorder browser mendukung MP4; selain itu hasilnya WebM. Render berlangsung real-time dan memerlukan tab tetap terbuka.
+
+Untuk langkah membuka, memasang, dan hosting, baca `CARA-PAKAI-BUNGA-VIDEO.md`.
