@@ -13,7 +13,7 @@
 main{width:min(100%,920px);margin:auto}.hero{padding:10px 4px 18px}.eyebrow{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:#c2b2ff;font-weight:750}.hero h1{font-size:clamp(1.65rem,6vw,2.45rem);line-height:1.1;margin:7px 0 8px}.hero p{color:var(--muted);line-height:1.55;margin:0;max-width:700px;font-size:.96rem}
 .grid{display:grid;gap:14px}.panel{background:linear-gradient(145deg,rgba(31,43,65,.98),rgba(24,33,50,.98));border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 12px 28px #05091440}.panel h2{font-size:1.02rem;margin:0 0 12px;display:flex;align-items:center;gap:9px}.step{width:25px;height:25px;border-radius:50%;display:inline-grid;place-items:center;background:#514585;color:white;font-size:.82rem}.hint{font-size:.84rem;color:var(--muted);line-height:1.5;margin:8px 0 0}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.file-picker{display:block;border:1px dashed #697895;border-radius:14px;padding:14px;background:#111a2a}.file-picker label{display:block;font-weight:700;margin-bottom:6px}.file-picker input{width:100%;font-size:16px;color:var(--ink)}.file-meta{margin-top:9px;color:var(--good);font-size:.86rem;overflow-wrap:anywhere}.file-meta.empty{color:var(--muted)}
 label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7px}.field{min-width:0;flex:1}select,textarea,button{font:inherit}select,textarea{width:100%;color:var(--ink);background:#111a2a;border:1px solid #52617d;border-radius:11px;padding:11px 12px;outline:none}select:focus,textarea:focus,input:focus-visible,button:focus-visible{outline:2px solid #c3afff;outline-offset:2px}textarea{min-height:150px;resize:vertical;line-height:1.5;font-size:16px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.colors{display:flex;gap:9px;flex-wrap:wrap}.color-choice{border:1px solid #52617d;color:var(--ink);background:#111a2a;border-radius:999px;padding:8px 12px;min-height:43px;display:flex;align-items:center;gap:8px;cursor:pointer}.color-choice[aria-pressed="true"]{border-color:#d6c9ff;box-shadow:0 0 0 2px #a78bfa55;background:#2a3150}.swatch{width:17px;height:17px;border-radius:50%;border:1px solid #ffffff80;background:var(--swatch)}
-.preview-shell{overflow:hidden;border-radius:13px;border:1px solid #465471;background:#080d17}.canvas-wrap{width:100%;aspect-ratio:16/9;display:grid;place-items:center;background:#080d17}.canvas-wrap canvas{display:block;width:100%;height:100%;object-fit:contain}.preview-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 12px;background:#141d2c}.preview-tools audio{width:100%;height:42px}.btn{border:0;border-radius:12px;background:linear-gradient(135deg,#b69aff,#8e7ee7);color:#16112a;font-weight:800;padding:12px 17px;min-height:46px;cursor:pointer}.btn.secondary{background:#293650;color:var(--ink);border:1px solid #52617d}.btn:disabled{opacity:.5;cursor:not-allowed}.action-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:13px}.progress{height:9px;border-radius:999px;background:#0d1421;overflow:hidden;border:1px solid #35435e;margin-top:12px}.progress>i{height:100%;display:block;width:0;background:linear-gradient(90deg,#8fdabc,#b69aff);transition:width .15s}.status{font-size:.88rem;line-height:1.5;color:var(--muted);min-height:1.5em;margin-top:9px}.status.error{color:#ffaaa5}.status.good{color:var(--good)}.fineprint{border-left:3px solid #8f80cf;padding:8px 11px;margin:12px 0 0;color:var(--muted);font-size:.82rem;line-height:1.5;background:#111a2a80;border-radius:0 8px 8px 0}.pill{display:inline-block;padding:3px 8px;background:#2c3550;border-radius:999px;color:#ddd3ff;font-size:.76rem}
+.preview-shell{overflow:hidden;border-radius:13px;border:1px solid #465471;background:#080d17}.canvas-wrap{width:100%;aspect-ratio:16/9;display:grid;place-items:center;background:#080d17}.canvas-wrap canvas{display:block;width:100%;height:100%;object-fit:contain}.preview-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 12px;background:#141d2c}.preview-tools audio{width:100%;height:42px}.btn{border:0;border-radius:12px;background:linear-gradient(135deg,#b69aff,#8e7ee7);color:#16112a;font-weight:800;padding:12px 17px;min-height:46px;cursor:pointer}.btn.secondary{background:#293650;color:var(--ink);border:1px solid #52617d}.btn:disabled{opacity:.5;cursor:not-allowed}.action-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:13px}.progress{height:11px;border-radius:999px;background:#0d1421;overflow:hidden;border:1px solid #35435e;margin-top:12px}.progress>i{height:100%;display:block;width:0;background:linear-gradient(90deg,#8fdabc,#b69aff);transition:width .2s}.progress-meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:7px;color:var(--muted);font-size:.82rem;line-height:1.4}.progress-meta strong{color:var(--ink)}.render-indicator{display:flex;align-items:center;gap:10px;color:#ddd3ff;font-size:.9rem;font-weight:700;margin-top:12px}.render-indicator[hidden]{display:none}.spinner{width:21px;height:21px;border-radius:50%;border:3px solid #596381;border-top-color:#c3afff;animation:spin .8s linear infinite;flex:0 0 auto}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.spinner{animation-duration:2.4s}}.status{font-size:.88rem;line-height:1.5;color:var(--muted);min-height:1.5em;margin-top:9px}.status.error{color:#ffaaa5}.status.good{color:var(--good)}.fineprint{border-left:3px solid #8f80cf;padding:8px 11px;margin:12px 0 0;color:var(--muted);font-size:.82rem;line-height:1.5;background:#111a2a80;border-radius:0 8px 8px 0}.pill{display:inline-block;padding:3px 8px;background:#2c3550;border-radius:999px;color:#ddd3ff;font-size:.76rem}
 @media(min-width:760px){body{padding:34px 24px 50px}.panel{padding:20px}.grid{gap:16px}.hero{padding-bottom:22px}.preview-tools{flex-wrap:nowrap}.preview-tools audio{width:auto;flex:1}}
 @media(max-width:420px){body{padding:13px 10px 28px}.panel{padding:13px;border-radius:15px}.fields{grid-template-columns:1fr}.color-choice{padding:7px 10px;font-size:.9rem}.action-row .btn{flex:1}}
 </style>
@@ -53,7 +53,7 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
         <button class="color-choice" type="button" data-color="mix" aria-pressed="false"><span class="swatch" style="--swatch:conic-gradient(#67dfff,#bc78ff,#ff75ad,#ffd977,#67dfff)"></span>Pelangi</button>
       </div>
       <div class="fields">
-        <div class="field"><label class="field-label" for="animation">Gaya animasi</label>
+        <div class="field"><label class="field-label" for="animation">Gaya animasi • 45 pilihan</label>
           <select id="animation" aria-describedby="animationHint"></select><p id="animationHint" class="hint" aria-live="polite"></p>
         </div>
         <div class="field"><label class="field-label" for="aspectRatio">Bentuk video</label>
@@ -120,9 +120,11 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
       <h2 id="export-title"><span class="step">6</span> Buat dan unduh</h2>
       <p class="hint">Video dirender saat diputar di browser. Jangan tutup tab atau kunci layar sampai unduhan selesai.</p>
       <div class="action-row"><button id="exportBtn" class="btn" type="button">Buat &amp; unduh video</button><button id="stopBtn" class="btn secondary" type="button" disabled>Hentikan</button><span id="formatBadge" class="pill">Format diperiksa browser</span></div>
-      <div class="progress" aria-label="Progres ekspor"><i id="progressBar"></i></div>
+      <div id="renderIndicator" class="render-indicator" hidden><span class="spinner" aria-hidden="true"></span><span id="renderLabel">Merender video…</span></div>
+      <div id="renderProgress" class="progress" role="progressbar" aria-label="Progres pembuatan video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progressBar"></i></div>
+      <div class="progress-meta"><strong id="progressPercent">0%</strong><span id="renderTime">Estimasi tampil setelah proses mulai.</span></div>
       <div id="status" class="status" role="status" aria-live="polite">Pilih audio untuk mulai. Unduhan memakai format video yang didukung browser.</div>
-      <p class="fineprint">Setiap video diberi watermark kecil “by Aria” di pojok kanan bawah. Jika browser tidak mendukung MP4 untuk rekaman langsung, hasilnya WebM. WebM tetap bisa diputar di banyak browser; untuk perangkat/aplikasi yang hanya menerima MP4, konversi WebM ke MP4 memakai aplikasi konverter tepercaya di perangkatmu. Tidak ada konversi otomatis di halaman ini.</p>
+      <p class="fineprint">Saat membuat video, ikon loading dan progres akan terlihat. Perkiraan waktu tersisa dihitung dari laju proses yang benar-benar terukur dan bisa berubah; layar perlu tetap aktif. Setiap video hanya diberi watermark kecil “by Aria” di pojok kanan bawah. Jika browser tidak mendukung MP4 untuk rekaman langsung, hasilnya WebM. WebM tetap bisa diputar di banyak browser; untuk perangkat/aplikasi yang hanya menerima MP4, konversi WebM ke MP4 memakai aplikasi konverter tepercaya di perangkatmu. Tidak ada konversi otomatis di halaman ini.</p>
     </section>
   </div>
 </main>
@@ -163,7 +165,27 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
     {id:'confetti',name:'Pesta kelopak',group:'Fantasi',description:'Potongan warna-warni jatuh meriah.',bloomBase:.85,bloomAmount:.12,speed:1.1,sway:.06,particles:'confetti'},
     {id:'heartglow',name:'Hati berkilau',group:'Fantasi',description:'Hati kecil melayang bersama cahaya.',bloomBase:.86,bloomAmount:.12,speed:.72,sway:.035,particles:'hearts'},
     {id:'misty',name:'Kabut berkilau',group:'Fantasi',description:'Kabut cahaya bergerak lembut di latar.',bloomBase:.88,bloomAmount:.1,speed:.4,sway:.03,particles:'mist'},
-    {id:'dream-mix',name:'Fantasi campuran',group:'Fantasi',description:'Goyangan lembut, kelopak, dan kilau berpadu.',bloomBase:.58,bloomAmount:.37,speed:.88,sway:.075,particles:'sparkle'}
+    {id:'dream-mix',name:'Fantasi campuran',group:'Fantasi',description:'Goyangan lembut, kelopak, dan kilau berpadu.',bloomBase:.58,bloomAmount:.37,speed:.88,sway:.075,particles:'sparkle'},
+    {id:'spring-sakura',name:'Sakura musim semi',group:'Bentuk bunga & taman',description:'Bunga sakura lima kelopak mekar di taman senja.',flowerShape:'sakura',petalCount:5,scene:'sunset',bloomBase:.61,bloomAmount:.34,speed:.72,sway:.045,particles:'pollen'},
+    {id:'sakura-fall',name:'Sakura berguguran',group:'Bentuk bunga & taman',description:'Kelopak sakura turun perlahan tertiup angin.',flowerShape:'sakura',petalCount:5,scene:'lavender',bloomBase:.84,bloomAmount:.12,speed:.66,sway:.09,particles:'rain'},
+    {id:'sakura-night',name:'Sakura malam berbintang',group:'Bentuk bunga & taman',description:'Sakura mekar dengan bintang kecil di langit malam.',flowerShape:'sakura',petalCount:5,scene:'moon',bloomBase:.58,bloomAmount:.34,speed:.38,sway:.035,particles:'stars'},
+    {id:'sakura-pollen',name:'Sakura berpendar',group:'Bentuk bunga & taman',description:'Butiran serbuk sari bercahaya mengitari sakura.',flowerShape:'sakura',petalCount:5,scene:'twilight',bloomBase:.66,bloomAmount:.29,speed:.58,sway:.055,particles:'pollen'},
+    {id:'lotus-morning',name:'Teratai pagi',group:'Bentuk bunga & taman',description:'Lapisan teratai terbuka dalam cahaya pagi lembut.',flowerShape:'lotus',petalCount:11,petalLayers:2,scene:'sunrise',bloomBase:.52,bloomAmount:.40,speed:.53,sway:.025,particles:'dew'},
+    {id:'lotus-ripple',name:'Teratai di atas air',group:'Bentuk bunga & taman',description:'Riak cahaya mengalun di sekitar bunga teratai.',flowerShape:'lotus',petalCount:10,petalLayers:2,scene:'teal',bloomBase:.72,bloomAmount:.23,speed:.42,sway:.025,particles:'ripple'},
+    {id:'lotus-lantern',name:'Teratai lentera',group:'Bentuk bunga & taman',description:'Teratai dan lentera kecil melayang pada malam tenang.',flowerShape:'lotus',petalCount:10,petalLayers:2,scene:'moon',bloomBase:.78,bloomAmount:.18,speed:.48,sway:.025,particles:'lanterns'},
+    {id:'rose-romance',name:'Mawar romantis',group:'Bentuk bunga & taman',description:'Mawar berlapis dengan hati lembut yang melayang.',flowerShape:'rose',petalCount:10,petalLayers:3,scene:'rose',bloomBase:.72,bloomAmount:.24,speed:.52,sway:.035,particles:'hearts'},
+    {id:'rose-firework',name:'Mawar pesta cahaya',group:'Bentuk bunga & taman',description:'Kembang cahaya mekar di belakang bunga mawar.',flowerShape:'rose',petalCount:10,petalLayers:3,scene:'twilight',bloomBase:.60,bloomAmount:.32,speed:.72,sway:.045,particles:'fireworks'},
+    {id:'rose-velvet',name:'Mawar beludru',group:'Bentuk bunga & taman',description:'Kelopak mawar berlapis dengan kabut warna lembut.',flowerShape:'rose',petalCount:11,petalLayers:3,scene:'rose',bloomBase:.66,bloomAmount:.27,speed:.38,sway:.025,particles:'mist'},
+    {id:'rose-breeze',name:'Mawar ditiup angin',group:'Bentuk bunga & taman',description:'Mawar bergerak anggun bersama pita angin berkilau.',flowerShape:'rose',petalCount:9,petalLayers:3,scene:'lavender',bloomBase:.75,bloomAmount:.18,speed:.72,sway:.095,particles:'ribbons'},
+    {id:'tulip-sunrise',name:'Ladang tulip fajar',group:'Bentuk bunga & taman',description:'Tulip membuka kelopaknya saat sinar pagi muncul.',flowerShape:'tulip',petalCount:6,scene:'sunrise',bloomBase:.52,bloomAmount:.36,speed:.58,sway:.05,particles:'rays'},
+    {id:'tulip-rainbow',name:'Tulip pelangi',group:'Bentuk bunga & taman',description:'Tulip berwarna dengan lengkung pelangi yang halus.',flowerShape:'tulip',petalCount:6,scene:'sunset',bloomBase:.68,bloomAmount:.25,speed:.62,sway:.055,particles:'rainbow'},
+    {id:'tulip-field',name:'Tulip di padang angin',group:'Bentuk bunga & taman',description:'Tulip bergoyang berombak di padang bunga.',flowerShape:'tulip',petalCount:6,scene:'teal',bloomBase:.86,bloomAmount:.11,speed:.96,sway:.15,particles:'floating'},
+    {id:'cosmos-night',name:'Kosmos langit malam',group:'Bentuk bunga & taman',description:'Bunga kosmos ramping dengan kilau bintang.',flowerShape:'cosmos',petalCount:12,scene:'moon',bloomBase:.61,bloomAmount:.31,speed:.45,sway:.04,particles:'stars'},
+    {id:'cosmos-orbit',name:'Kosmos orbit',group:'Bentuk bunga & taman',description:'Kelopak kecil mengitari bunga seperti orbit planet.',flowerShape:'cosmos',petalCount:12,scene:'deep',bloomBase:.69,bloomAmount:.25,speed:.56,sway:.035,particles:'orbit'},
+    {id:'cosmos-firework',name:'Kosmos kembang api',group:'Bentuk bunga & taman',description:'Kembang cahaya warna-warni mekar di langit kosmos.',flowerShape:'cosmos',petalCount:12,scene:'deep',bloomBase:.67,bloomAmount:.25,speed:.7,sway:.04,particles:'fireworks'},
+    {id:'garden-dew',name:'Taman embun',group:'Bentuk bunga & taman',description:'Tetes embun berkilau berayun di udara pagi.',flowerShape:'classic',scene:'teal',bloomBase:.77,bloomAmount:.18,speed:.52,sway:.04,particles:'dew'},
+    {id:'garden-ribbons',name:'Taman pita cahaya',group:'Bentuk bunga & taman',description:'Pita cahaya bergerak seperti aurora di taman.',flowerShape:'lotus',petalCount:10,petalLayers:2,scene:'lavender',bloomBase:.68,bloomAmount:.25,speed:.62,sway:.05,particles:'ribbons'},
+    {id:'garden-lanterns',name:'Taman lentera malam',group:'Bentuk bunga & taman',description:'Lentera kecil melayang di antara bunga malam.',flowerShape:'classic',scene:'moon',bloomBase:.79,bloomAmount:.16,speed:.43,sway:.035,particles:'lanterns'}
   ];
   function currentAnimation(){return ANIMATION_CATALOG.find(a=>a.id===$('animation').value)||ANIMATION_CATALOG[0];}
   function populateAnimationCatalog(){
@@ -177,7 +199,7 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
   function updateAnimationHint(){const style=currentAnimation();$('animationHint').textContent=style?style.description:'';}
   let chosenColor = 'purple', fileUrl = null, animeUrl = null, animeBitmap = null, audioContext = null, sourceNode = null, audioDestination = null;
   let recorder = null, recording = false, chunks = [], chosenMime = '', lastDownloadUrl = null;
-  let renderDuration = 0, startedAt = 0;
+  let renderDuration = 0, startedAt = 0, exportStartedAt = 0, stopReason = '';
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const flowers = [
     {x:.50,y:.52,size:.205,phase:0,stem:.97},
@@ -189,6 +211,15 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
   const particles = Array.from({length:45},(_,i)=>({x:(i*73%997)/997,y:(i*139%991)/991,s:.35+(i%7)*.12,phase:i*1.73,drift:(i%5-2)*.05,hue:[198,278,326,45][i%4]}));
 
   function setStatus(text, kind='') { statusEl.textContent = text; statusEl.className = 'status' + (kind ? ' '+kind : ''); }
+  function setProgress(percent){const safe=Math.max(0,Math.min(100,percent));progressBar.style.width=safe+'%';$('progressPercent').textContent=Math.floor(safe)+'%';$('renderProgress').setAttribute('aria-valuenow',String(Math.floor(safe)));}
+  function showRenderIndicator(active,label='Merender video…'){$('renderIndicator').hidden=!active;if(label)$('renderLabel').textContent=label;}
+  function setEta(cur){
+    const remaining=Math.max(0,renderDuration-cur),elapsed=(performance.now()-exportStartedAt)/1000;
+    if(elapsed<2||cur<.4){$('renderTime').textContent='Mengukur kecepatan proses…';return;}
+    const rate=cur/elapsed;if(!Number.isFinite(rate)||rate<=0){$('renderTime').textContent='Perkiraan waktu belum tersedia';return;}
+    const estimate=remaining/rate,finish=new Date(Date.now()+estimate*1000),hh=String(finish.getHours()).padStart(2,'0'),mm=String(finish.getMinutes()).padStart(2,'0');
+    $('renderTime').textContent=`Sisa ~${fmtTime(estimate)} • selesai sekitar ${hh}.${mm} (perkiraan, bisa berubah)`;
+  }
   function fmtTime(s){ if(!Number.isFinite(s)) return '0:00'; const m=Math.floor(s/60), sec=Math.floor(s%60); return `${m}:${String(sec).padStart(2,'0')}`; }
   function selectedRenderDuration(){
     const d=Number.isFinite(audio.duration)?audio.duration:0, cap=$('durationLimit').value;
@@ -236,22 +267,38 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
   function drawFlower(f,t,i){
     const W=canvas.width,H=canvas.height,x=f.x*W,y=f.y*H,size=f.size*W,style=currentAnimation();
     const open=style.bloomBase+style.bloomAmount*(.5+.5*Math.sin(t*style.speed+f.phase));
-    const wind=Math.sin(t*style.speed+f.phase)*style.sway;
-    const baseHue=hueFor(i); drawStem(f,t,i);
+    const wind=Math.sin(t*style.speed+f.phase)*style.sway,shape=style.flowerShape||'classic';
+    const petals=style.petalCount||9,layers=style.petalLayers||1,baseHue=hueFor(i);drawStem(f,t,i);
     ctx.save();ctx.translate(x,y);ctx.rotate(wind);
-    const petals=9, hue=baseHue;
-    for(let p=0;p<petals;p++){
-      ctx.save();ctx.rotate(p*Math.PI*2/petals+t*.025);
-      ctx.scale(open,open);
-      const grad=ctx.createLinearGradient(0,-size*.08,0,-size*.63);
-      const sat=flowerSaturation();grad.addColorStop(0,`hsla(${hue},${Math.min(100,sat+8)}%,88%,.99)`);grad.addColorStop(.58,`hsla(${hue},${sat}%,72%,.98)`);grad.addColorStop(1,`hsla(${hue},${Math.max(18,sat-8)}%,56%,.96)`);
-      ctx.fillStyle=grad;ctx.beginPath();ctx.ellipse(0,-size*.34,size*.145,size*.34,0,0,Math.PI*2);ctx.fill();
-      ctx.strokeStyle=`hsla(${hue},100%,92%,.34)`;ctx.lineWidth=Math.max(1,W*.0018);ctx.stroke();ctx.restore();
+    for(let layer=layers-1;layer>=0;layer--){
+      const count=Math.max(5,petals-(layer&&shape==='lotus'?2:0));
+      const shrink=layer===0?1:(shape==='rose'?(.78-layer*.12):(.78-layer*.16));
+      for(let p=0;p<count;p++){
+        ctx.save();ctx.rotate(p*Math.PI*2/count+t*.018+layer*Math.PI/count);ctx.scale(open,open);
+        const hue=(baseHue+(layer?layer*5:0))%360,sat=flowerSaturation();
+        const grad=ctx.createLinearGradient(0,-size*.04,0,-size*.65);
+        grad.addColorStop(0,`hsla(${hue},${Math.min(100,sat+8)}%,90%,.99)`);grad.addColorStop(.56,`hsla(${hue},${sat}%,72%,.98)`);grad.addColorStop(1,`hsla(${hue},${Math.max(18,sat-8)}%,54%,.96)`);
+        ctx.fillStyle=grad;ctx.strokeStyle=`hsla(${hue},100%,94%,.32)`;ctx.lineWidth=Math.max(1,W*.0016);
+        if(shape==='sakura'){
+          ctx.beginPath();ctx.moveTo(0,-size*.07);ctx.bezierCurveTo(-size*.11,-size*.18,-size*.21,-size*.42,0,-size*.57);ctx.bezierCurveTo(size*.21,-size*.42,size*.11,-size*.18,0,-size*.07);ctx.closePath();
+        }else if(shape==='tulip'){
+          ctx.beginPath();ctx.moveTo(-size*.14,-size*.06);ctx.bezierCurveTo(-size*.21,-size*.33,-size*.16,-size*.59,-size*.04,-size*.52);ctx.quadraticCurveTo(0,-size*.44,size*.02,-size*.31);ctx.quadraticCurveTo(size*.11,-size*.62,size*.19,-size*.46);ctx.bezierCurveTo(size*.25,-size*.28,size*.16,-size*.08,size*.14,-size*.06);ctx.quadraticCurveTo(0,size*.035,-size*.14,-size*.06);ctx.closePath();
+        }else{
+          let rx=size*.145,ry=size*.33*shrink,cy=-size*.33*shrink;
+          if(shape==='rose'){rx=size*(.17-(1-shrink)*.06);ry=size*.29*shrink;cy=-size*(.31+(1-shrink)*.07);}
+          if(shape==='cosmos'){rx=size*.095;ry=size*.39;cy=-size*.38;}
+          if(shape==='lotus'){rx=size*.17;ry=size*.36*shrink;cy=-size*.35*shrink;}
+          ctx.beginPath();ctx.ellipse(0,cy,rx,ry,0,0,Math.PI*2);
+        }
+        ctx.fill();ctx.stroke();ctx.restore();
+      }
     }
-    const center=ctx.createRadialGradient(-size*.018,-size*.025,1,0,0,size*.13);center.addColorStop(0,'#fff8bd');center.addColorStop(.48,'#ffd875');center.addColorStop(1,'#d88037');ctx.fillStyle=center;ctx.beginPath();ctx.arc(0,0,size*.13,0,Math.PI*2);ctx.fill();
+    const centerSize=shape==='rose'?.105:(shape==='sakura'?.105:.13);
+    const center=ctx.createRadialGradient(-size*.018,-size*.025,1,0,0,size*centerSize);center.addColorStop(0,'#fff8bd');center.addColorStop(.48,'#ffd875');center.addColorStop(1,'#d88037');ctx.fillStyle=center;ctx.beginPath();ctx.arc(0,0,size*centerSize,0,Math.PI*2);ctx.fill();
     for(let k=0;k<10;k++){const a=k*2.4;ctx.fillStyle='rgba(255,255,255,.46)';ctx.beginPath();ctx.arc(Math.cos(a)*size*.076,Math.sin(a)*size*.076,size*.008,0,Math.PI*2);ctx.fill();}
     ctx.restore();
   }
+
   function drawParticles(t){
     const W=canvas.width,H=canvas.height,fx=currentAnimation().particles;
     if(fx==='rain'||fx==='floating'||fx==='snow'){
@@ -275,6 +322,22 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
       const cx=W*.5,cy=H*.05;ctx.save();ctx.translate(cx,cy);for(let i=0;i<13;i++){ctx.save();ctx.rotate(i*Math.PI/13+Math.sin(t*.2)*.05);const grad=ctx.createLinearGradient(0,0,0,H*.76);grad.addColorStop(0,`rgba(255,227,151,${.10+.05*Math.sin(t+i)})`);grad.addColorStop(1,'rgba(255,227,151,0)');ctx.fillStyle=grad;ctx.beginPath();ctx.moveTo(-W*.012,0);ctx.lineTo(-W*.075,H*.8);ctx.lineTo(W*.075,H*.8);ctx.lineTo(W*.012,0);ctx.fill();ctx.restore();}ctx.restore();
     } else if(fx==='mist'){
       for(let i=0;i<7;i++){const p=particles[i],x=W*(.1+.8*((p.x+t*.012)%1)),y=H*(.28+p.y*.58+Math.sin(t*.22+p.phase)*.035),r=W*(.08+p.s*.035),g=ctx.createRadialGradient(x,y,1,x,y,r);g.addColorStop(0,`hsla(${hueFor(i)},82%,76%,.12)`);g.addColorStop(1,'rgba(160,180,255,0)');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,r*2,r*2);}
+    } else if(fx==='pollen'){
+      particles.slice(0,32).forEach((p,i)=>{const x=W*(p.x+Math.sin(t*.32+p.phase)*.035),y=H*(.18+p.y*.69+Math.sin(t*.45+p.phase)*.025),r=W*.0025*(.6+p.s);ctx.save();ctx.shadowBlur=r*5;ctx.shadowColor='rgba(255,222,139,.7)';ctx.fillStyle=`rgba(255,223,145,${.32+.5*(.5+.5*Math.sin(t*1.2+p.phase))})`;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();ctx.restore();});
+    } else if(fx==='ripple'){
+      for(let ring=0;ring<4;ring++){const p=(t*.12+ring*.25)%1,r=W*(.055+p*.17),a=(1-p)*.23;ctx.beginPath();ctx.ellipse(W*.5,H*.74,r,r*.28,0,0,Math.PI*2);ctx.strokeStyle=`rgba(145,226,255,${a})`;ctx.lineWidth=Math.max(1,H*.003*(1-p));ctx.stroke();}
+    } else if(fx==='orbit'){
+      for(let ring=0;ring<3;ring++){const rx=W*(.18+ring*.055),ry=H*(.12+ring*.055),rot=t*(.18+ring*.035)+ring*.8;ctx.save();ctx.translate(W*.5,H*.52);ctx.rotate(rot);ctx.beginPath();ctx.ellipse(0,0,rx,ry,0,0,Math.PI*2);ctx.strokeStyle=`rgba(182,214,255,${.12+ring*.035})`;ctx.lineWidth=Math.max(1,W*.0015);ctx.stroke();for(let k=0;k<2;k++){const a=t*(.45+ring*.07)+k*Math.PI;const x=Math.cos(a)*rx,y=Math.sin(a)*ry;ctx.fillStyle=`hsla(${hueFor(ring+k)},90%,82%,.82)`;ctx.shadowBlur=W*.012;ctx.shadowColor=ctx.fillStyle;ctx.beginPath();ctx.arc(x,y,W*.005*(1+ring*.18),0,Math.PI*2);ctx.fill();}ctx.restore();}
+    } else if(fx==='fireworks'){
+      for(let burst=0;burst<3;burst++){const phase=(t*.22+burst*.37)%1, cx=W*(.2+burst*.3),cy=H*(.17+(burst%2)*.12),radius=H*(.025+phase*.16),alpha=(1-phase)*.72;ctx.save();ctx.strokeStyle=`hsla(${hueFor(burst*2)},92%,76%,${alpha})`;ctx.fillStyle=`hsla(${hueFor(burst*2)},100%,88%,${alpha})`;ctx.lineWidth=Math.max(1,W*.002);for(let ray=0;ray<12;ray++){const a=ray*Math.PI/6+burst;const x=cx+Math.cos(a)*radius,y=cy+Math.sin(a)*radius;ctx.beginPath();ctx.moveTo(cx+Math.cos(a)*radius*.66,cy+Math.sin(a)*radius*.66);ctx.lineTo(x,y);ctx.stroke();ctx.beginPath();ctx.arc(x,y,W*.0035,0,Math.PI*2);ctx.fill();}ctx.restore();}
+    } else if(fx==='ribbons'){
+      for(let band=0;band<4;band++){ctx.save();ctx.beginPath();for(let x=0;x<=W;x+=W/40){const y=H*(.2+band*.15)+Math.sin(x/W*5+t*.46+band*1.7)*H*.055;if(x===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);}const hue=hueFor(band);ctx.strokeStyle=`hsla(${hue},92%,78%,${.13+band*.025})`;ctx.lineWidth=H*.009;ctx.shadowBlur=H*.025;ctx.shadowColor=`hsla(${hue},95%,70%,.4)`;ctx.stroke();ctx.restore();}
+    } else if(fx==='rainbow'){
+      const x=W*.5,y=H*.77,rx=W*.29,ry=H*.51;for(let band=0;band<6;band++){ctx.beginPath();ctx.ellipse(x,y,rx-band*W*.012,ry-band*H*.018,0,Math.PI*1.12,Math.PI*1.88);ctx.strokeStyle=`hsla(${[0,28,54,145,205,275][band]},88%,76%,.23)`;ctx.lineWidth=H*.012;ctx.stroke();}
+    } else if(fx==='dew'){
+      particles.slice(0,22).forEach((p,i)=>{const x=W*(p.x+Math.sin(t*.35+p.phase)*.018),y=H*(.22+p.y*.66+Math.sin(t*.55+p.phase)*.025),r=W*.004*(.5+p.s);ctx.save();const g=ctx.createRadialGradient(x-r*.3,y-r*.35,1,x,y,r*1.5);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.3,'rgba(164,231,255,.65)');g.addColorStop(1,'rgba(110,187,238,.12)');ctx.fillStyle=g;ctx.beginPath();ctx.ellipse(x,y,r*.78,r*1.15,.15,0,Math.PI*2);ctx.fill();ctx.restore();});
+    } else if(fx==='lanterns'){
+      for(let i=0;i<9;i++){const phase=t*.19+i*1.73,x=W*(.08+((i*.137+Math.sin(phase)*.025)% .84)),y=H*(.2+((i*.197-t*.018+.9)% .72)),w=W*.025,h=H*.045;ctx.save();ctx.shadowBlur=H*.035;ctx.shadowColor='rgba(255,194,104,.6)';ctx.fillStyle='rgba(255,190,105,.16)';ctx.strokeStyle='rgba(255,224,166,.58)';ctx.lineWidth=Math.max(1,W*.0014);roundRect(ctx,x-w/2,y-h/2,w,h,w*.25);ctx.fill();ctx.stroke();ctx.fillStyle='rgba(255,220,145,.8)';ctx.beginPath();ctx.arc(x,y,w*.13,0,Math.PI*2);ctx.fill();ctx.restore();}
     } else {
       particles.slice(0,18).forEach((p,i)=>{let a=.15+.35*(.5+.5*Math.sin(t*1.5+p.phase));ctx.fillStyle=`rgba(218,234,255,${a})`;ctx.beginPath();ctx.arc(p.x*W,p.y*H,W*.002*(1+p.s),0,Math.PI*2);ctx.fill();});
     }
@@ -330,7 +393,9 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
   }
   function paint(now){
     const t=now/1000, W=canvas.width,H=canvas.height;
-    const bg=ctx.createLinearGradient(0,0,0,H);bg.addColorStop(0,'#10162b');bg.addColorStop(.55,'#202d49');bg.addColorStop(1,'#132b31');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+    const style=currentAnimation(),scene=style.scene||'garden';
+    const scenes={garden:['#10162b','#202d49','#132b31'],sunset:['#24193a','#59405d','#29414b'],sunrise:['#23324b','#6d6570','#315c58'],lavender:['#171c39','#403a68','#244451'],moon:['#080f29','#172448','#101e32'],twilight:['#11152e','#2d315a','#263b54'],teal:['#0d222d','#1d4651','#153c3b'],rose:['#28152c','#563047','#37253d'],deep:['#080f22','#172238','#101b32']};
+    const colors=scenes[scene]||scenes.garden,bg=ctx.createLinearGradient(0,0,0,H);bg.addColorStop(0,colors[0]);bg.addColorStop(.55,colors[1]);bg.addColorStop(1,colors[2]);ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
     const isBgPhoto=!!animeBitmap&&$('photoLayout').value==='background';if(isBgPhoto)drawPhotoBackground(t);
     const glow=ctx.createRadialGradient(W*.51,H*.48,0,W*.51,H*.48,W*.54);glow.addColorStop(0,`hsla(${hueFor(0)},60%,46%,.25)`);glow.addColorStop(1,'rgba(20,24,45,0)');ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
     // Latar taman sederhana, disamarkan ketika foto penuh dipakai.
@@ -339,7 +404,7 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
     const sceneFlowers=isPortrait()?[{x:.50,y:.66,size:.30,phase:0,stem:.98},{x:.20,y:.78,size:.16,phase:1.8,stem:.98},{x:.80,y:.77,size:.17,phase:3.1,stem:.98},{x:.36,y:.83,size:.11,phase:4.4,stem:.99},{x:.65,y:.84,size:.12,phase:2.2,stem:.99}]:flowers;
     sceneFlowers.forEach((f,i)=>drawFlower(f,t,i));drawParticles(t);drawPhotoCard(t);
     drawLyrics(Number.isFinite(audio.currentTime)?audio.currentTime:0);drawWatermark();
-    if(recording){const cur=Math.min(audio.currentTime,renderDuration);progressBar.style.width=(renderDuration?Math.min(100,cur/renderDuration*100):0)+'%';if(renderDuration&&cur>=renderDuration-.04){audio.pause();stopRecording();}}
+    if(recording){const cur=Math.min(audio.currentTime,renderDuration),pct=renderDuration?Math.min(99,cur/renderDuration*100):0;setProgress(pct);setEta(cur);if(renderDuration&&cur>=renderDuration-.04){stopReason='complete';showRenderIndicator(true,'Menyelesaikan file video…');$('renderTime').textContent='Audio selesai, sedang merapikan file rekaman…';audio.pause();stopRecording();}}
     requestAnimationFrame(paint);
   }
   requestAnimationFrame(paint);
@@ -391,7 +456,7 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
     return audioContext.resume();
   }
   function stopRecording(){if(recorder&&recorder.state!=='inactive')recorder.stop();}
-  $('stopBtn').addEventListener('click',()=>{if(recording){audio.pause();stopRecording();setStatus('Ekspor dihentikan. Jika hasil sempat terekam, browser akan menyiapkannya.');}});
+  $('stopBtn').addEventListener('click',()=>{if(recording){stopReason='manual';audio.pause();showRenderIndicator(true,'Menyiapkan hasil parsial…');stopRecording();setStatus('Kamu menghentikan proses sebelum selesai. File yang sempat dibuat akan ditandai sebagai parsial.');}});
   $('exportBtn').addEventListener('click',async()=>{
     if(!audio.src||!Number.isFinite(audio.duration)){setStatus('Pilih audio yang bisa diputar sebelum ekspor.','error');return;}
     updateFormat();if(!window.MediaRecorder||!canvas.captureStream||!chosenMime){setStatus('Browser ini tidak menyediakan perekaman video yang dibutuhkan. Coba versi terbaru Chrome atau Edge di HP/komputer.','error');return;}
@@ -403,23 +468,24 @@ label.field-label{display:block;font-size:.88rem;font-weight:700;margin-bottom:7
       const fps=Number($('fps').value),videoStream=canvas.captureStream(fps),tracks=[...videoStream.getVideoTracks(),...audioDestination.stream.getAudioTracks()];
       const combined=new MediaStream(tracks);chunks=[];
       const options={mimeType:chosenMime,videoBitsPerSecond:Number($('resolution').value)===1080?6500000:3500000,audioBitsPerSecond:128000};
-      recorder=new MediaRecorder(combined,options);recording=true;$('exportBtn').disabled=true;$('stopBtn').disabled=false;progressBar.style.width='0%';
+      recorder=new MediaRecorder(combined,options);recording=true;stopReason='';$('exportBtn').disabled=true;$('stopBtn').disabled=false;setProgress(0);showRenderIndicator(true);$('renderTime').textContent='Mengukur kecepatan proses…';
       const ext=chosenMime.includes('mp4')?'mp4':'webm';
       recorder.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
-      recorder.onerror=e=>{recording=false;$('exportBtn').disabled=false;$('stopBtn').disabled=true;setStatus('Ekspor gagal di browser. Coba 720p, 24 fps, atau audio lebih pendek.','error');};
+      recorder.onerror=e=>{recording=false;$('exportBtn').disabled=false;$('stopBtn').disabled=true;showRenderIndicator(false);setStatus('Ekspor gagal di browser. Coba 720p, 24 fps, atau audio lebih pendek.','error');};
       recorder.onstop=()=>{
         recording=false;$('exportBtn').disabled=false;$('stopBtn').disabled=true;
         tracks.forEach(t=>t.stop());
         const blob=new Blob(chunks,{type:recorder.mimeType||chosenMime});
-        if(!blob.size){setStatus('Tidak ada data video yang berhasil direkam. Coba browser terbaru atau ekspor lebih pendek.','error');return;}
-        const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`bunga-video-${new Date().toISOString().slice(0,10)}.${ext}`;document.body.appendChild(a);a.click();a.remove();
+        if(!blob.size){showRenderIndicator(false);setStatus('Tidak ada data video yang berhasil direkam. Coba browser terbaru atau ekspor lebih pendek.','error');return;}
+        const partial=stopReason!=='complete',url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`bunga-video-${new Date().toISOString().slice(0,10)}${partial?'-parsial':''}.${ext}`;document.body.appendChild(a);a.click();a.remove();
         if(lastDownloadUrl)URL.revokeObjectURL(lastDownloadUrl);lastDownloadUrl=url;setTimeout(()=>{if(lastDownloadUrl===url){URL.revokeObjectURL(url);lastDownloadUrl=null;}},120000);
-        progressBar.style.width='100%';setStatus(`Selesai • ${ext.toUpperCase()} • ${(blob.size/1024/1024).toFixed(1)} MB. Cek folder Unduhan / Downloads.`, 'good');
+        if(partial){showRenderIndicator(false);setStatus(`File parsial diunduh • ${ext.toUpperCase()} • ${(blob.size/1024/1024).toFixed(1)} MB. Proses tidak mencapai 100%.`, '');}
+        else{setProgress(100);showRenderIndicator(false);$('renderTime').textContent='Selesai';setStatus(`Selesai • ${ext.toUpperCase()} • ${(blob.size/1024/1024).toFixed(1)} MB. Cek folder Unduhan / Downloads.`, 'good');}
         $('playBtn').textContent='▶ Putar pratinjau';
       };
-      recorder.start(1000);startedAt=performance.now();
-      await audio.play();setStatus(`Merekam ${fmtTime(renderDuration)} • ${$('resolution').value}p • ${fps} fps. Biarkan tab terbuka dan layar tetap aktif.`);
-    }catch(err){recording=false;$('exportBtn').disabled=false;$('stopBtn').disabled=true;setStatus(`Tidak bisa memulai ekspor: ${err&&err.message?err.message:'fitur browser tidak tersedia'}. Coba Chrome/Edge terbaru, pilih ulang file, lalu ulangi.`, 'error');}
+      recorder.start(1000);startedAt=performance.now();exportStartedAt=performance.now();stopReason='';
+      await audio.play();setStatus(`Merekam ${fmtTime(renderDuration)} • ${$('resolution').value}p • ${fps} fps. Perkiraan waktu akan menyesuaikan dengan laju proses. Biarkan tab terbuka dan layar tetap aktif.`);
+    }catch(err){recording=false;$('exportBtn').disabled=false;$('stopBtn').disabled=true;showRenderIndicator(false);setStatus(`Tidak bisa memulai ekspor: ${err&&err.message?err.message:'fitur browser tidak tersedia'}. Coba Chrome/Edge terbaru, pilih ulang file, lalu ulangi.`, 'error');}
   });
   document.addEventListener('visibilitychange',()=>{if(document.hidden&&recording)setStatus('Tab sedang di latar. Kembali ke halaman ini dan jangan kunci layar agar rekaman tidak terhenti.');});
   if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
