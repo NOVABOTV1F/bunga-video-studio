@@ -1,36 +1,33 @@
-# Cara pakai Studio Video Lirik
+# Cara pakai Studio Bunga · 9 Video Pilihan
 
-## Mulai dari HP
+## Buka di HP
 
-- **Paling mudah:** buka https://novabotv1f.github.io/bunga-video-studio/ di Chrome Android. Pilih **Pasang aplikasi** atau **Tambahkan ke layar utama** dari menu browser bila tersedia.
-- **HTML mandiri:** buka `bunga-video-studio.html` di Chrome/Chromium. Untuk pengalaman terbaik, gunakan halaman HTTPS di atas.
-- File klip, MP3, dan gambar hanya dibaca oleh browser di perangkatmu. Aplikasi tidak mengunggahnya.
+1. Buka situs aplikasi lewat Chrome Android: `https://novabotv1f.github.io/bunga-video-studio/`.
+2. Tunggu video contoh yang dipilih dimuat. Koneksi internet diperlukan untuk pertama kali memuat klip video.
+3. Ketuk salah satu dari sembilan kartu untuk mengganti video animasi. Pratinjau di atas ikut berganti.
 
-## Buat video lirik
+## Tambah warna, musik, dan lirik
 
-1. Unggah **video sumber** yang ingin dipakai. Footage ini tetap menjadi video utama; suara dari video sumber akan dimute saat ekspor.
-2. Pilih warna background atau unggah gambar background. Atur **Ukuran klip di kanvas** untuk menampilkan background di sekitar klip.
-3. Unggah gambar/foto anime sebagai layer tambahan. Atur ukuran dan posisi mendatar/tegaknya.
-4. Unggah MP3 pengganti, lalu isi nama musik dan nama artis (opsional). Judul/artis bisa ditampilkan di video.
-5. Tempel lirik. Format timestamp seperti `[00:05.20]Lirik` lebih terkontrol. Baris tanpa timestamp akan dibagi rata sepanjang lagu sebagai perkiraan, jadi koreksi manual bila perlu.
-6. Tekan **Putar pratinjau** untuk memeriksa komposisi. Pilih resolusi dan frame rate, lalu tekan **Buat & unduh video**. Render berjalan selama durasi lagu; jangan tutup tab atau kunci layar. Untuk HP lambat, gunakan 480p dan coba lagu pendek dulu.
+1. Pilih tint **Asli, Biru, Ungu, Pink,** atau **Campuran**. Tint/filter diterapkan ke video yang dipilih; hasilnya bergantung pada warna video asal.
+2. Pilih MP3 dari HP. MP3 diproses hanya di browser, tidak diunggah. Suara bawaan klip dimatikan.
+3. Isi judul musik dan nama artis bila mau.
+4. Tempel lirik. Untuk mengatur waktu, tambahkan timestamp di awal baris, contoh: `[00:05.20]Lirik pertama`. Tanpa timestamp, lirik dibagi rata sepanjang lagu, jadi waktu tampilnya perkiraan dan bisa berbeda dari vokal.
+5. Putar lagu untuk mengecek. Ketuk **Buat & unduh video** untuk merekam hasil. Jaga browser tetap terbuka dan layar menyala sampai selesai.
 
-## Batasan video sumber & watermark
+## Tentang sembilan klip dan ekspor
 
-Watermark/logo yang sudah tertanam di footage sumber tetap terlihat dan tidak dihapus. Background pilihan tampil di belakang klip, bukan menggantikan objek latar yang sudah menyatu ke video opaque. Untuk memperlihatkan background baru, kecilkan ukuran klip; hasilnya background tampak di pinggir klip. Pakai hanya video, musik, dan gambar yang kamu miliki atau berhak gunakan.
+- Kesembilan pilihan memakai klip referensi yang kamu kirim, bukan animasi buatan baru. Klip dioptimalkan untuk web dengan resolusi maksimum 720p dan tanpa audio sumber, tetapi adegan/geraknya tetap dari video yang sama.
+- Klip pilihan diulang otomatis jika lagu lebih panjang dari video.
+- Video yang memiliki logo atau watermark tertanam akan tetap menampilkannya. Aplikasi tidak menghapus watermark. Hasil juga punya tulisan kecil `by Aria`.
+- Resolusi 480p lebih ringan untuk HP; 540p seimbang; 720p lebih tajam tapi lebih berat. Render berlangsung real-time, selama durasi lagu.
+- MediaRecorder browser menentukan format akhir. Hasil bisa MP4 hanya bila browser mendukung rekaman MP4; umumnya Chrome Android mengunduh WebM.
+- Tidak ada pengunggahan MP3/lirik pengguna dan tidak ada API key. Video contoh diunduh dari situs statis aplikasi saat diputar.
 
-## Format & privasi
+## Deploy ke Cloudflare Pages
 
-- Ekspor dikerjakan di browser dengan Canvas, Web Audio, dan MediaRecorder. Output vertikal 9:16, pilihan 480/540/720p dan 24/30 fps.
-- Ekstensi file mengikuti format yang benar-benar direkam: MP4 jika browser mendukung MediaRecorder MP4, selain itu WebM. Chrome Android umumnya memakai WebM.
-- Render bersifat real-time. Performa, suara, durasi yang bisa diproses, dan kualitas akhir bergantung pada browser serta perangkat. Pastikan ada ruang penyimpanan.
-- Tidak ada layanan API atau backend. File lokal tidak dikirim keluar oleh aplikasi.
+1. Unduh dan ekstrak `bunga-video-studio-pwa.zip`.
+2. Di Cloudflare buka **Workers & Pages → Create → Pages** dan pilih metode upload/deploy.
+3. Unggah **semua isi paket** ke root situs, termasuk `index.html`, `manifest.webmanifest`, `sw.js`, dan seluruh folder `assets/` (khususnya `assets/videos/` dan `assets/posters/`). Jangan unggah `index.html` saja.
+4. Buka alamat HTTPS yang diberikan. Pilih **Tambahkan ke layar utama** atau **Pasang aplikasi** dari Chrome jika tersedia.
 
-## Hosting di Cloudflare Pages
-
-1. Unduh paket `bunga-video-studio-pwa.zip` dan ekstrak.
-2. Di Cloudflare buka **Workers & Pages → Create → Pages** dan pilih metode upload/deploy yang tersedia.
-3. Unggah isi paket ke akar situs, termasuk `index.html`, `manifest.webmanifest`, `sw.js`, dan folder `assets/`.
-4. Buka URL HTTPS di Chrome Android. Untuk memperbarui versi setelah pernah dipasang, tutup lalu buka ulang aplikasi; bila masih melihat versi lama, muat ulang situs agar cache service worker diperbarui.
-
-Paket ini statis, tidak memerlukan server backend, API key, maupun layanan berbayar.
+Paket PWA statis, tanpa backend, layanan berbayar, atau API key. Klip video menambah ukuran paket sekitar 35 MB.

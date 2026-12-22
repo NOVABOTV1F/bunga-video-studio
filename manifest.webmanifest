@@ -1,7 +1,7 @@
 {
-  "name": "Studio Video Lirik · Aria",
-  "short_name": "Video Lirik",
-  "description": "Editor video lirik musik lokal: pakai klip sendiri, ganti lagu, background dan foto anime.",
+  "name": "Studio Bunga · 9 Video Pilihan",
+  "short_name": "Studio Bunga",
+  "description": "Pilih satu dari sembilan video bunga, ganti warna, tambahkan lirik dan MP3.",
   "lang": "id-ID",
   "start_url": "./index.html",
   "scope": "./",
@@ -9,8 +9,8 @@
   "background_color": "#100d18",
   "theme_color": "#100d18",
   "icons": [
-    {"src":"assets/app-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"assets/app-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},
-    {"src":"assets/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+    {"src":"assets/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},
+    {"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
   ]
 }
