@@ -10,4 +10,4 @@ Editor video bunga yang memakai **sembilan video contoh yang Arisa kirim** sebag
 - Ekspor Canvas + Web Audio + MediaRecorder, 9:16, 480/540/720p, 24/30 fps; ekstensi MP4 hanya bila didukung browser, selain itu WebM.
 - Logo/watermark yang sudah tertanam di klip tidak dihapus. Hasil menambahkan tulisan kecil `by Aria`.
 
-Lihat `CARA-PAKAI-BUNGA-VIDEO.md` untuk panduan membuka di HP dan hosting Cloudflare Pages.
+File HTML mandiri dengan semua klip tertanam tersedia sebagai unduhan terpisah (sekitar 26 MB). Repositori situs memakai `index.html` beserta folder aset; untuk hosting/instal PWA gunakan paket lengkap `bunga-video-studio-pwa.zip`. Lihat `CARA-PAKAI-BUNGA-VIDEO.md`.
