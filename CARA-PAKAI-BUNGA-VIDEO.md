@@ -1,31 +1,30 @@
-# Cara pakai: Buat Video Bunga
+# Cara pakai Studio Video Bunga
 
-## Buka dan pasang di HP
+## Buka di HP
 
-1. Unduh `bunga-video-studio-pwa.zip`, lalu ekstrak seluruh isinya. Jangan pisahkan `index.html` dari folder `assets`.
-2. Untuk mencoba, buka `index.html` dengan browser modern. Untuk memasang ke layar utama, hosting paket lengkap lewat HTTPS terlebih dahulu.
-3. Di Android, buka alamat HTTPS melalui Chrome, lalu pilih **Install app / Pasang aplikasi** atau **Tambahkan ke layar utama**.
+- **Coba satu file:** buka `bunga-video-studio.html` di browser yang mendukung Canvas dan MediaRecorder. File ini sudah berisi ilustrasinya.
+- **Pasang sebagai aplikasi:** unggah seluruh isi ZIP ke hosting HTTPS, lalu buka URL-nya di Chrome Android dan pilih **Pasang aplikasi / Tambahkan ke layar utama**. Jangan pisahkan `index.html` dari folder `assets`.
 
-## Membuat video
+## Buat video
 
-1. Ketuk salah satu kartu contoh. Ada 10 video: referensi utama dan 9 contoh animasi dari video yang kamu kirim. Kartu pilihan menampilkan cuplikan bergerak dari klip asli dan pratinjau besar memutar pilihanmu, bukan animasi bunga buatan baru. Klip contoh akan diulang jika lagu lebih panjang daripada klip.
-2. Pilih warna asli atau salah satu filter rona. Selain warna asli, filter bekerja pada seluruh frame sehingga warna latar juga bisa berubah.
-3. Pilih MP3 dari perangkatmu. Audio diproses lokal di browser dan tidak dikirim ke server.
-4. Lirik bersifat opsional. Aplikasi mencoba membaca lirik yang sudah tertanam di metadata/tag MP3 (jika ada). Jika tidak ada metadata lirik dan kolom dibiarkan kosong, video tidak menampilkan teks apa pun. Lirik yang ditempel dibagi rata sepanjang lagu. Ini bukan transkrip suara dan bukan pencocokan waktu nyanyian.
-5. Pilih kualitas dan fps, lalu tekan **Buat & unduh video**. Biarkan tab terbuka dan layar menyala. Progress mengikuti durasi audio yang sudah diproses; perkiraan sisa bisa berubah.
-6. Browser bisa menghasilkan MP4 atau WebM. Format ditampilkan dari kemampuan MediaRecorder yang tersedia; WebM tidak diberi nama MP4.
+1. Pilih salah satu dari 10 gaya animasi. Gambar bunganya karya baru untuk aplikasi ini, bukan video contoh mentah; karena itu logo TikTok dari klip contoh tidak ikut tampil.
+2. Pilih palet warna. Tint memengaruhi seluruh gambar sedikit, termasuk latar.
+3. Isi nama musik dan artis jika perlu. Nama musik/artis akan diisi dari metadata MP3 apabila tersedia, dan tetap bisa diganti. Artis boleh dikosongkan. Kotak judul menentukan apakah informasi musik tampil sebentar di awal video.
+4. Pilih MP3 dari HP. Audio dianalisis lokal untuk membuat gerak/cahaya bereaksi pada energi bass, lalu dipadukan langsung ke video. Aplikasi tidak mengubah nada lagu dan tidak menebak BPM.
+5. Tambahkan lirik bila mau: pilih hingga dua file `.lrc`, `.srt`, atau `.txt`, tempel lirik, atau biarkan aplikasi membaca tag lirik ID3 dari MP3. LRC/SRT/SYLT memakai timestamp. USLT dan teks biasa tidak punya sinkronisasi baris, jadi dibagi merata atau tampil sesuai teks yang tersedia. Aplikasi tidak mentranskripsi vokal otomatis.
+6. Pilih 540p untuk render yang lebih ringan atau 720p untuk lebih jelas. Tekan **Buat & unduh video** dan jangan kunci layar sampai selesai.
 
-## Batasan yang perlu diketahui
+## Format & privasi
 
-- Video contoh diperkecil untuk web tetapi memakai footage dan gerakan yang kamu kirim. Jangan gunakan klip yang hak pakainya tidak kamu miliki untuk publikasi.
-- Jika MP3 lebih panjang, klip pilihan akan berulang dari awal. Batas transisi loop mengikuti isi klip dan mungkin terlihat.
-- Performa, durasi ekspor, format, dan kualitas tergantung browser/HP. Mulai dengan lagu pendek dan 540p untuk uji pertama.
-- MP3 dan teks lirik tidak diunggah. Hosting hanya menyajikan halaman dan klip contoh.
+- Aplikasi tidak mengunggah MP3 maupun lirik. Ilustrasi statis dimuat sebagai aset web.
+- Safari/perangkat tertentu mungkin mendukung MP4 H.264. Chrome Android umumnya menyimpan WebM. Nama ekstensi dan pesan selesai mengikuti format yang betul-betul dihasilkan browser, bukan janji MP4.
+- Durasi render dan kualitas dipengaruhi HP/browser. Coba 540p dan lagu pendek dulu bila HP lambat.
+- Watermark pada hasil hanya **by Aria**.
 
-## Deploy Cloudflare Pages
+## Hosting Cloudflare Pages
 
-1. Masuk Cloudflare → **Workers & Pages** → **Create** → **Pages**.
-2. Pilih metode yang tersedia seperti **Direct Upload**, lalu unggah folder hasil ekstrak yang berisi `index.html`, `manifest.webmanifest`, `sw.js`, dan seluruh `assets/`.
-3. Setelah URL `https://...pages.dev` aktif, buka di Chrome HP dan pasang melalui menu Chrome.
+1. Ekstrak ZIP. Masuk Cloudflare → **Workers & Pages** → **Create** → **Pages**.
+2. Pilih **Direct Upload** (atau metode Pages lain yang tersedia) dan unggah isi folder paket, termasuk `index.html`, `manifest.webmanifest`, `sw.js`, serta seluruh `assets/scenes/`.
+3. Buka alamat HTTPS hasil deploy di Chrome Android untuk memasang aplikasi.
 
-Pastikan semua file video di `assets/` ikut terunggah; jika tidak, pilihan contoh tidak dapat diputar.
+Jika gambar atau kartu gaya kosong, pastikan seluruh isi folder `assets` ikut terunggah.

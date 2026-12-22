@@ -1,11 +1,11 @@
-# Buat Video Bunga
+# Studio Video Bunga
 
-Aplikasi PWA untuk memilih satu animasi dari video contoh yang Arisa kirim, lalu memasukkan MP3 lokal, lirik opsional, melihat pratinjau, dan merender video.
+PWA/mobile web untuk membuat video bunga orisinal dari musik MP3 pribadi. Karya memakai lima ilustrasi bunga baru dan sepuluh preset gerak kamera/kelopak/cahaya, bukan footage TikTok; tidak ada logo TikTok yang ikut ke hasil.
 
-- 10 contoh penuh: video referensi utama dan 9 contoh tambahan. Cuplikan kartu berputar otomatis agar gerakannya bisa dilihat sebelum memilih. Berkas penuh diunduh / dipadatkan untuk ukuran web; urutan gerak dan gaya visualnya tetap mengikuti sumber. File contoh tidak memiliki suara sumber, supaya hasil hanya berisi MP3 yang dipilih pengguna.
-- Klip contoh otomatis diulang jika lagu lebih panjang.
-- Warna asli atau filter rona; filter selain asli mempengaruhi seluruh gambar, bukan hanya kelopak.
-- MP3 diproses lokal dengan Web Audio. Aplikasi membaca lirik ID3 USLT bila tertanam; tidak mentranskripsi vokal. Jika kosong, tidak ada teks; lirik yang ditempel dibagi merata berdasarkan durasi audio.
-- Ekspor MP4 hanya jika didukung browser; selain itu WebM. Progress berjalan berdasarkan waktu audio yang benar-benar dirender.
+- Pilih satu dari 10 preset animasi, salah satu dari 8 palet, lalu tambahkan MP3. Gerak bunga dan cahaya bereaksi pada energi bass; aplikasi tidak mengukur BPM atau mengubah nada lagu.
+- Nama musik/artis dicoba dibaca dari tag MP3 dan bisa diedit. Artis opsional; judul ditampilkan di awal video bila kotaknya aktif.
+- Lirik bisa dibaca dari ID3 USLT/SYLT pada MP3, ditempel, atau diimpor dari sampai dua file `.lrc`, `.srt`, atau `.txt`. Timestamp LRC/SRT/SYLT digunakan; teks tanpa timestamp hanya dibagi rata. Tidak ada speech-to-text otomatis.
+- MP3 dan lirik diproses di browser, tidak diunggah. Gambar ilustrasi ikut disajikan sebagai aset statis.
+- Ekspor dibuat di sisi-klien dengan Canvas, Web Audio, dan MediaRecorder. MP4 dipakai hanya bila browser mendukung H.264 MP4; umumnya Chrome Android menghasilkan WebM. Format file mengikuti hasil rekaman nyata.
 
-Hosting HTTPS diperlukan untuk pemasangan PWA. Paket tidak mengunggah MP3, tetapi file contoh video dimuat dari hosting.
+Untuk instalasi PWA, host folder ini melalui HTTPS. Langkah lengkap ada di `CARA-PAKAI-BUNGA-VIDEO.md`.

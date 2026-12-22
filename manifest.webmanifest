@@ -1,6 +1,6 @@
 {
-  "name": "Buat Video Bunga",
-  "short_name": "Video Bunga",
+  "name": "Studio Video Bunga",
+  "short_name": "Bunga Studio",
   "lang": "id-ID",
   "start_url": "./index.html",
   "scope": "./",
