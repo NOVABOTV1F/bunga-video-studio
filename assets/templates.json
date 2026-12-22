@@ -1,0 +1,102 @@
+[
+  {
+    "src": "ref-main.mp4",
+    "poster": "ref-main.jpg",
+    "duration": 89.7,
+    "width": 540,
+    "height": 960,
+    "originalWidth": 1080,
+    "originalHeight": 1920,
+    "sourceDuration": 90.2
+  },
+  {
+    "src": "contoh-01.mp4",
+    "poster": "contoh-01.jpg",
+    "duration": 60.0,
+    "width": 540,
+    "height": 306,
+    "originalWidth": 1018,
+    "originalHeight": 576,
+    "sourceDuration": 60.0
+  },
+  {
+    "src": "contoh-02.mp4",
+    "poster": "contoh-02.jpg",
+    "duration": 74.5,
+    "width": 540,
+    "height": 304,
+    "originalWidth": 1022,
+    "originalHeight": 576,
+    "sourceDuration": 74.5
+  },
+  {
+    "src": "contoh-03.mp4",
+    "poster": "contoh-03.jpg",
+    "duration": 18.5,
+    "width": 540,
+    "height": 960,
+    "originalWidth": 576,
+    "originalHeight": 1024,
+    "sourceDuration": 18.6
+  },
+  {
+    "src": "contoh-04.mp4",
+    "poster": "contoh-04.jpg",
+    "duration": 32.1,
+    "width": 772,
+    "height": 960,
+    "originalWidth": 576,
+    "originalHeight": 716,
+    "sourceDuration": 32.1
+  },
+  {
+    "src": "contoh-05.mp4",
+    "poster": "contoh-05.jpg",
+    "duration": 39.2,
+    "width": 540,
+    "height": 304,
+    "originalWidth": 1024,
+    "originalHeight": 576,
+    "sourceDuration": 39.2
+  },
+  {
+    "src": "contoh-06.mp4",
+    "poster": "contoh-06.jpg",
+    "duration": 33.7,
+    "width": 540,
+    "height": 406,
+    "originalWidth": 768,
+    "originalHeight": 576,
+    "sourceDuration": 33.7
+  },
+  {
+    "src": "contoh-07.mp4",
+    "poster": "contoh-07.jpg",
+    "duration": 36.2,
+    "width": 540,
+    "height": 960,
+    "originalWidth": 576,
+    "originalHeight": 1024,
+    "sourceDuration": 36.2
+  },
+  {
+    "src": "contoh-08.mp4",
+    "poster": "contoh-08.jpg",
+    "duration": 124.5,
+    "width": 540,
+    "height": 306,
+    "originalWidth": 1016,
+    "originalHeight": 576,
+    "sourceDuration": 124.5
+  },
+  {
+    "src": "contoh-09.mp4",
+    "poster": "contoh-09.jpg",
+    "duration": 39.3,
+    "width": 540,
+    "height": 304,
+    "originalWidth": 1024,
+    "originalHeight": 576,
+    "sourceDuration": 39.3
+  }
+]
